@@ -36,6 +36,7 @@
 * [Black Hat Python, 2nd Edition: Python Programming for Hackers and Pentesters](https://www.amazon.com/Black-Hat-Python-2nd-Programming/dp/1718501129)
 
 ## Videos
+- [Fundamentals of Python for Cybersecurity by Google](https://youtu.be/4pe1fn3Gus0?si=qUsI-qtDoAGpOHVY)
 
 ##
 
@@ -47,5 +48,8 @@ You can access the my other awesome lists [here](https://cyberthreatdefence.com/
 
 ### Contributors
 [Thanks goes to these contributors](https://github.com/cybersecurity-dev/awesome-python-programming-resources/graphs/contributors)!
+
+### License
+[![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](http://creativecommons.org/publicdomain/zero/1.0)
 
 [🔼 Back to top](#awesome-python-programming-resources)
