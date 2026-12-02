@@ -5,6 +5,54 @@
         </a>
     </p>
 
+```mermaid
+timeline
+    title Python Programming Language Timeline
+
+    1989 : Guido van Rossum begins developing Python
+
+    1991 : Python 0.9.0 released
+         : Classes, functions, exceptions, and core data types introduced
+
+    1994 : Python 1.0 released
+         : Lambda, map, filter, and reduce added
+
+    2000 : Python 2.0 released
+         : List comprehensions and garbage collection introduced
+
+    2001 : Python Software Foundation established
+
+    2008 : Python 3.0 released
+         : Major language redesign
+         : Improved Unicode support
+         : print becomes a function
+
+    2010 : Python 2.7 released
+         : Final major Python 2 version
+
+    2015 : Python 3.5 released
+         : async and await syntax introduced
+         : Type hints added
+
+    2018 : Guido van Rossum steps down as Python's BDFL
+
+    2020 : Python 2 reaches end of life
+         : Python 3.9 released
+
+    2021 : Python 3.10 released
+         : Structural pattern matching introduced
+
+    2022 : Python 3.11 released
+         : Significant performance improvements
+
+    2023 : Python 3.12 released
+         : Improved error messages and performance
+
+    2024 : Python 3.13 released
+         : Experimental free-threaded mode
+         : Experimental JIT compiler
+```
+
 # **`Awesome`** Python Programming Resources
 </div>
 
