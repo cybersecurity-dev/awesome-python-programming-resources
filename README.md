@@ -178,51 +178,57 @@ ishikawa-beta
 </p>
 
 ```mermaid
-timeline
-    title Python Programming Language Timeline
+---
+config:
+  sankey:
+    width: 900
+    height: 500
+    useMaxWidth: true
+    showValues: true
+    prefix: ""
+    suffix: " hours"
+    linkColor: gradient
+    nodeAlignment: justify
+    nodeWidth: 18
+    nodePadding: 16
+---
+sankey-beta
 
-    1989 : Guido van Rossum begins developing Python
+Python Course,Foundations,20
+Python Course,Program Design,15
+Python Course,Data and Persistence,15
+Python Course,Testing and Quality,10
+Python Course,Web Development,15
+Python Course,Automation and Async,10
+Python Course,Advanced Python,15
 
-    1991 : Python 0.9.0 released
-         : Classes, functions, exceptions, and core data types introduced
+Foundations,Syntax and Types,8
+Foundations,Functions,6
+Foundations,Collections,6
 
-    1994 : Python 1.0 released
-         : Lambda, map, filter, and reduce added
+Program Design,Modules and Packages,5
+Program Design,Error Handling,4
+Program Design,Object-Oriented Python,6
 
-    2000 : Python 2.0 released
-         : List comprehensions and garbage collection introduced
+Data and Persistence,JSON and CSV,4
+Data and Persistence,SQL and SQLite,6
+Data and Persistence,NumPy and pandas,5
 
-    2001 : Python Software Foundation established
+Testing and Quality,pytest,5
+Testing and Quality,Type Hints,3
+Testing and Quality,Ruff and mypy,2
 
-    2008 : Python 3.0 released
-         : Major language redesign
-         : Improved Unicode support
-         : print becomes a function
+Web Development,FastAPI,7
+Web Development,Pydantic,4
+Web Development,Authentication,4
 
-    2010 : Python 2.7 released
-         : Final major Python 2 version
+Automation and Async,CLI Automation,4
+Automation and Async,asyncio,4
+Automation and Async,Docker and CI,2
 
-    2015 : Python 3.5 released
-         : async and await syntax introduced
-         : Type hints added
-
-    2018 : Guido van Rossum steps down as Python's BDFL
-
-    2020 : Python 2 reaches end of life
-         : Python 3.9 released
-
-    2021 : Python 3.10 released
-         : Structural pattern matching introduced
-
-    2022 : Python 3.11 released
-         : Significant performance improvements
-
-    2023 : Python 3.12 released
-         : Improved error messages and performance
-
-    2024 : Python 3.13 released
-         : Experimental free-threaded mode
-         : Experimental JIT compiler
+Advanced Python,Architecture,5
+Advanced Python,Performance,5
+Advanced Python,Portfolio Project,5
 ```
 
 ## 📖 Contents
