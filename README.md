@@ -1,9 +1,181 @@
 <div align="center">
     <p align="center">
         <a href="https://github.com/cybersecurity-dev/awesome-python-programming-language">
-          <img width="10%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/python.svg" />
+          <img width="7%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/python.svg" />
         </a>
     </p>
+
+```mermaid
+ishikawa-beta
+  Python Programming Mastery
+    Months 1-2: Foundations and Collections
+      Development environment
+        Python
+        pip
+        venv
+        VS Code or PyCharm
+      Language fundamentals
+        Variables and data types
+        Conditions and loops
+        Functions
+        Input and output
+      Collections
+        Lists and tuples
+        Sets
+        Dictionaries
+        Comprehensions
+      Text processing
+        String operations
+        Regular expressions
+        Formatting
+        Parsing
+      Deliverables
+        Console calculator
+        Task manager
+        Text-analysis tool
+
+    Months 3-4: Reliable and Object-Oriented Python
+      Program organization
+        Modules
+        Packages
+        Imports
+        Virtual environments
+      Reliability
+        Exceptions
+        Logging
+        File handling
+        Input validation
+      Object-oriented programming
+        Classes and objects
+        Properties
+        Data classes
+        Inheritance
+      Software design
+        Composition
+        Abstract base classes
+        Protocols
+        Dependency injection
+      Deliverables
+        Reusable package
+        Inventory application
+
+    Months 5-6: Pythonic Programming and Data
+      Functional techniques
+        First-class functions
+        Closures
+        Higher-order functions
+        map, filter and reduce
+      Pythonic constructs
+        Iterators
+        Generators
+        Decorators
+        Context managers
+      Data formats
+        JSON
+        CSV
+        Serialization
+        pathlib
+      Persistence
+        SQL
+        SQLite
+        SQLAlchemy
+        Repository pattern
+      Deliverables
+        Lazy processing pipeline
+        Database application
+
+    Months 7-8: Quality and Web APIs
+      Automated testing
+        pytest
+        Fixtures
+        Parameterized tests
+        Mocking
+        Integration tests
+      Code quality
+        Type hints
+        mypy
+        Ruff
+        Black
+        Coverage
+      API development
+        HTTP and REST
+        FastAPI
+        Pydantic
+        OpenAPI
+      Web security
+        Authentication
+        Authorization
+        Input validation
+        Secure configuration
+      Deliverables
+        Quality-controlled package
+        Tested REST API
+
+    Months 9-10: Automation and Concurrency
+      Automation
+        argparse or Typer
+        Filesystem automation
+        Subprocesses
+        Scheduled tasks
+      Delivery
+        Packaging
+        Docker
+        Environment configuration
+        CI workflows
+      Parallel execution
+        Threads
+        Processes
+        concurrent.futures
+        Queues
+      Asynchronous Python
+        asyncio
+        Tasks
+        Async context managers
+        Asynchronous HTTP
+      Deliverables
+        Automation CLI
+        Asynchronous service
+
+    Months 11-12: Data and Advanced Architecture
+      Data analysis
+        NumPy
+        pandas
+        Matplotlib
+        Jupyter
+      Performance
+        timeit
+        cProfile
+        Memory profiling
+        Algorithm optimization
+      Architecture
+        Design patterns
+        Layered architecture
+        Dependency boundaries
+        Configuration management
+      Production readiness
+        Security
+        Structured logging
+        Documentation
+        Deployment
+      Deliverables
+        Data-analysis report
+        Production portfolio project
+```
+
+# **`Awesome`** Python Programming Resources
+</div>
+
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]() 
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
+
+<p align="center">
+    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
+    &nbsp;
+    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    &nbsp;
+    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
+    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
+</p>
 
 ```mermaid
 timeline
@@ -52,22 +224,6 @@ timeline
          : Experimental free-threaded mode
          : Experimental JIT compiler
 ```
-
-# **`Awesome`** Python Programming Resources
-</div>
-
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]() 
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
-
-<p align="center">
-    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
-    &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
-    &nbsp;
-    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
-    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
-</p>
-
 
 ## 📖 Contents
 - [Books](#books)
